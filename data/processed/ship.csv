@@ -1,0 +1,2 @@
+name,gross_tonnage,length_m,beam_m,design_draught_m,speed_service_kn,speed_max_kn,propulsion_power_kw,installed_electric_power_kw,source,data_type
+MSC Seaside,153516,323.0,41.0,8.55,21.0,23.0,40000,62400,Fincantieri technical sheet,official

@@ -1,0 +1,7 @@
+port_id,name,country,lon,lat,eu,tz,coord_source
+ESBCN,Barcelona,Spain,2.166667,41.35,True,Europe/Madrid,searoute port dataset (UN/LOCODE)
+TNLGO,La Goulette,Tunisia,10.307553,36.810072,False,Africa/Tunis,searoute port dataset (UN/LOCODE)
+ITPMO,Palermo,Italy,13.359375,38.126231,True,Europe/Rome,searoute port dataset (UN/LOCODE)
+ITNAP,Napoli,Italy,14.260143,40.843073,True,Europe/Rome,searoute port dataset (UN/LOCODE)
+ITLIV,Livorno,Italy,10.302591,43.550994,True,Europe/Rome,searoute port dataset (UN/LOCODE)
+FRMRS,Marseille,France,5.355148,43.292341,True,Europe/Paris,searoute port dataset (UN/LOCODE)

@@ -1,0 +1,17 @@
+# secrets and credentials: NEVER commit these
+.env
+.streamlit/secrets.toml
+secrets.toml
+Neo4j-*.txt
+*credentials*.txt
+
+# python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# misc
+*.zip
+.DS_Store
